@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31 31 1192 1192" role="img" aria-labelledby="title">
+  <title id="title">DH Lab Workspace</title>
+  <defs>
+    <radialGradient id="tile" cx="26%" cy="12%" r="95%">
+      <stop stop-color="#22211e"/>
+      <stop offset="1" stop-color="#151515"/>
+    </radialGradient>
+    <linearGradient id="monogram" x1="14%" y1="0" x2="88%" y2="100%">
+      <stop stop-color="#ffdc96"/>
+      <stop offset=".56" stop-color="#f8d185"/>
+      <stop offset="1" stop-color="#e8ba72"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="22%" y1="0" x2="77%" y2="100%">
+      <stop stop-color="#ffe09d"/>
+      <stop offset=".52" stop-color="#eac17c"/>
+      <stop offset="1" stop-color="#ffdb96"/>
+    </linearGradient>
+  </defs>
+  <rect x="63" y="63" width="1128" height="1128" rx="224" fill="url(#tile)" stroke="url(#rim)" stroke-width="64"/>
+  <path fill="url(#monogram)" transform="translate(627 627) scale(1.24) translate(-610 -588)" d="M531 334h78v264l-80 91v-37
+    c0-59-44-104-104-104s-106 49-106 111c0 61 50 110 109 110 54 0 86-32 128-79l98-111
+    c58-67 103-103 165-103 95 0 161 65 161 156v208h-80V632c0-47-30-83-78-83
+    -51 0-81 39-120 83L602 744c-58 65-111 98-178 98-101 0-184-81-184-182
+    0-102 80-183 183-183 40 0 79 12 108 40z
+    M651 334h78v154c-27 18-53 44-78 71z M651 719l78-86v207h-78z"/>
+</svg>

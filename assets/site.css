@@ -1,6 +1,6 @@
 @font-face {
-  font-family: Bricolage;
-  src: url("fonts/bricolage.woff2") format("woff2");
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans.woff2") format("woff2");
   font-weight: 400 800;
   font-display: swap;
 }
@@ -25,7 +25,7 @@
   --line: #cec5cc;
   --mint: #b2e8cc;
   --orange: #ffae78;
-  --display: Bricolage, Inter, system-ui, sans-serif;
+  --display: "DM Sans", Inter, system-ui, sans-serif;
   --body: Inter, system-ui, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
 }
@@ -50,13 +50,8 @@ section[id], #start { scroll-margin-top: 1.5rem; }
 .skip:focus { transform: none; }
 .site-header { background: var(--night); color: var(--cream); border-bottom: 1px solid #ffffff27; }
 .header-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; min-height: 4.6rem; gap: 1.25rem; }
-.brand { display: inline-flex; align-items: center; gap: .65rem; color: inherit; text-decoration: none; white-space: nowrap; font: 800 1.36rem/1 Bricolage, system-ui, sans-serif; letter-spacing: -.04em; min-height: 2.75rem; }
-.mark { width: 1.78rem; height: 1.78rem; position: relative; border: 1.5px solid currentColor; display: block; border-radius: .35rem; color: var(--ink); background: var(--mint); }
-.mark span { display: block; position: absolute; width: .3rem; height: .3rem; border-radius: .1rem; background: currentColor; }
-.mark span:first-child { left: .31rem; top: .66rem; }
-.mark span:nth-child(2) { right: .31rem; top: .38rem; }
-.mark span:nth-child(3) { right: .31rem; bottom: .38rem; }
-.mark::after { content: ""; width: .5rem; height: .54rem; border: 1px solid currentColor; border-right: 0; position: absolute; left: .55rem; top: .5rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; color: inherit; text-decoration: none; white-space: nowrap; font: 800 1.36rem/1 "DM Sans", system-ui, sans-serif; letter-spacing: -.04em; min-height: 2.75rem; }
+.brand-mark { width: 2rem; height: 2rem; flex: none; }
 .site-nav { display: flex; align-items: center; gap: clamp(1.1rem, 3vw, 2.8rem); }
 .site-nav a, .locales a, .gallery-back { min-height: 2.5rem; display: inline-flex; align-items: center; text-decoration: none; font-size: .89rem; color: #e0d9e3; font-weight: 600; }
 .site-nav a:hover, .gallery-back:hover { color: var(--mint); }
@@ -72,7 +67,7 @@ section[id], #start { scroll-margin-top: 1.5rem; }
 }
 .hero-inner { display: grid; grid-template-columns: minmax(0, .91fr) minmax(0, 1.09fr); gap: clamp(1.6rem, 4vw, 4.1rem); align-items: center; padding-block: clamp(4rem, 8.6vw, 8rem); }
 .field { color: var(--mint); font: 600 .84rem/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.35rem; }
-h1 { font-size: clamp(3.15rem, 5.45vw, 5.6rem); line-height: 1.02; letter-spacing: -.055em; }
+h1 { font-size: clamp(2.6rem, 5.05vw, 4.67rem); line-height: 1.02; letter-spacing: -.055em; }
 :lang(ko) h1 { font-size: clamp(2.7rem, 5.1vw, 5.25rem); line-height: 1.08; letter-spacing: -.065em; }
 .hero h1 span { color: var(--mint); }
 .lead { max-width: 36rem; font-size: clamp(1rem, 1.5vw, 1.18rem); }
@@ -89,7 +84,7 @@ h1 { font-size: clamp(3.15rem, 5.45vw, 5.6rem); line-height: 1.02; letter-spacin
 
 .section { padding-block: clamp(3.75rem, 7vw, 7rem); }
 .section h2 { font-size: clamp(2.45rem, 5vw, 4.9rem); letter-spacing: -.06em; line-height: 1.06; max-width: 19ch; }
-:lang(en) :is(.hero h1, #problems h2) { font-family: Inter, system-ui, sans-serif; letter-spacing: -.04em; }
+:lang(en) :is(.hero h1, #problems h2) { letter-spacing: -.04em; }
 :lang(ko) .section h2 { font-size: clamp(2.2rem, 4.15vw, 4.35rem); line-height: 1.12; max-width: 20ch; }
 .problems-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 2.7vw, 2.5rem); margin-top: clamp(1.85rem, 3.7vw, 3.5rem); }
 .problem-card { display: flex; flex-direction: column; align-items: flex-start; }
@@ -144,7 +139,7 @@ h1 { font-size: clamp(3.15rem, 5.45vw, 5.6rem); line-height: 1.02; letter-spacin
 .styles-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.4rem, 3vw, 2.75rem); margin-top: clamp(1.5rem, 3.5vw, 3rem); }
 .style-card a { display: block; border: 1px solid var(--ink); border-radius: .55rem; overflow: hidden; }
 .style-card img { aspect-ratio: 3/2; object-fit: cover; }
-.style-card h2 { font: 750 clamp(1.55rem, 3vw, 2.6rem)/1.1 Bricolage, system-ui, sans-serif; letter-spacing: -.04em; margin-top: .85rem; }
+.style-card h2 { font: 750 clamp(1.55rem, 3vw, 2.6rem)/1.1 "DM Sans", system-ui, sans-serif; letter-spacing: -.04em; margin-top: .85rem; }
 .style-card p { color: var(--muted); margin-top: .25rem; }
 
 @media (max-width: 1010px) {
