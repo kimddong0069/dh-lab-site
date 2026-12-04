@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Start with one AI session and one research question. Keep experiments, findings, and decisions together as your research team grows.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="stylesheet" href="assets/site.css">
+  <title>DH Lab — An AI research team for computer architecture and systems</title>
+</head>
+<body>
+
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><span></span><span></span><span></span></span><span>DH Lab</span></a>
+    <nav class="site-nav" aria-label="DH Lab"><a href="#problems">The workflow today</a><a href="#capabilities">How it works</a><a href="#vision">Our vision</a></nav>
+    <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="ko/">한국어</a><a lang="en" hreflang="en" href="en/" aria-current="page">English</a></div>
+  </div>
+</header>
+<main id="content">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="field">Computer Architecture &amp; Systems</p>
+        <h1>Lead your own<br><span>AI research team.</span></h1>
+        <p class="lead">DH Lab is an AI research workspace for computer architecture and systems. Start by giving one of your AI sessions a research question.</p>
+        <div class="actions">
+          <a class="button primary" href="#start">Try DH Lab now</a>
+          <a class="button secondary" href="#capabilities">See how it works</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/illustrations/team.webp" width="1200" height="800" alt="A researcher and AI teammates review a shared question and experiment notes." fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+  <section class="problems section" id="problems">
+    <div class="wrap">
+      <h2>Ever done research with AI like this?</h2>
+      <div class="problems-grid"><article class="problem-card">
+  <div class="problem-art"><img src="assets/illustrations/parallel.webp" width="1200" height="800" alt="Late at night, a researcher searches the fork1, fork2, and fork3 terminal tabs for the sessions waiting for a reply." loading="lazy" decoding="async"></div>
+  <h3>You started them in parallel. Two were waiting for you.</h3>
+  <p>Fork, fork, fork… You start three sessions and step away. When you get back, one is running experiments and the other two have been waiting for a reply. You find out by opening all three tabs.</p>
+  <a class="source" href="https://github.com/anthropics/claude-code/issues/58247">User report on parallel sessions</a>
+</article>
+<article class="problem-card">
+  <div class="problem-art"><img src="assets/illustrations/handoff.webp" width="1200" height="800" alt="A week later, a researcher in a dark lab looks through run folders to find which one produced a plot." loading="lazy" decoding="async"></div>
+  <h3>A week later, at lab meeting. Which run made this plot?</h3>
+  <p>You have the plot. Was it from final or final-v2? You open a fresh session to ask, then find yourself digging up the configuration and explaining why you ran that comparison in the first place.</p>
+  <a class="source" href="https://www.anthropic.com/research/effective-harnesses-for-long-running-agents">Study of handoffs between sessions</a>
+</article>
+<article class="problem-card">
+  <div class="problem-art"><img src="assets/illustrations/missing-control.webp" width="1200" height="800" alt="Lit by a monitor, the researcher finds an empty row beside a polished plot where the prefetcher-off run belongs." loading="lazy" decoding="async"><span class="art-aside">Oh. Should I run it now?</span></div>
+  <h3>The experiment is done. The key comparison is missing.</h3>
+  <blockquote class="dialogue"><p><b>You</b> <span>You said the prefetcher made it faster. Did you run it with the prefetcher off?</span></p><p><b>AI</b> <span>Good catch. Want me to run that now?</span></p></blockquote>
+  <a class="source" href="https://pub.sakana.ai/ai-scientist-v2/paper/paper.pdf#page=54">AI Scientist-v2’s missing comparison</a>
+</article></div>
+    </div>
+  </section>
+  <section class="capabilities section" id="capabilities">
+    <div class="wrap">
+      <h2>Start with one research question.</h2>
+      <div class="capabilities-list"><article class="capability">
+  <div class="capability-art"><img src="assets/illustrations/record.webp" width="1200" height="800" alt="Linked research records connect a question, hypothesis, run configuration, and result." loading="lazy" decoding="async"></div>
+  <div class="capability-copy">
+    <h3>A structured way to run your research.</h3>
+    <p>Write down the question, decide what to compare, and keep the result with its evidence. Just as our computer architecture ancestors intended.</p>
+    <p class="detail">Trace a number on a plot to its run and configuration. The next session can pick up the questions and decisions recorded in Git.</p>
+    <details class="record"><summary>Open a sample research record</summary><dl><div><dt>Question</dt><dd>Does prefetching reduce execution time on this workload?</dd></div><div><dt>Comparison</dt><dd>Use the same workload and configuration with prefetching on and off.</dd></div><div><dt>Run records</dt><dd>Link each run’s configuration, commit, and output to the question.</dd></div></dl></details>
+  </div>
+</article>
+<article class="capability">
+  <div class="capability-art"><img src="assets/illustrations/researcher.webp" width="1200" height="800" alt="A researcher and an AI teammate mark a missing comparison on an experiment plan." loading="lazy" decoding="async"></div>
+  <div class="capability-copy">
+    <h3>AI that asks questions, thinks critically, and acts like a researcher.</h3>
+    <p>Research skills guide your AI through finding untested conditions in prior work, designing comparisons that distinguish hypotheses, and checking findings against actual runs.</p>
+    <p class="detail">Rigorous in experiments. Concise in reporting. Critical of its own conclusions.</p>
+  </div>
+</article>
+<article class="capability">
+  <div class="capability-art"><img src="assets/illustrations/team.webp" width="1200" height="800" alt="A researcher and AI teammates review their parallel work around a shared research record." loading="lazy" decoding="async"></div>
+  <div class="capability-copy">
+    <h3>You and your AI sessions work as one research team.</h3>
+    <p>Give one session the literature review and another the experiment design so both can move in parallel. Workspace shows who owns the work, how far they’ve gotten, and what needs your decision.</p>
+    <p class="detail">See what the team is doing in one place.</p>
+  </div>
+</article></div>
+    </div>
+  </section>
+  <section class="vision section" id="vision">
+    <div class="wrap vision-inner">
+      <h2>The research team we want to build</h2>
+      <div class="vision-copy" id="start">
+        <p class="vision-setup">Today, you ask the first question.</p>
+        <p class="vision-line">We’re building a team where AI asks the next one, tests a hypothesis, and moves the research forward.</p>
+        <a class="button primary" href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">Try DH Lab now</a>
+        <p class="install-note">Installation requires access to the dp-kit repository.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner"><a class="brand" href="#top"><span class="mark" aria-hidden="true"><span></span><span></span><span></span></span><span>DH Lab</span></a><div><a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a></div></div>
+</footer>
+
+</body>
+</html>
