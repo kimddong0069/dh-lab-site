@@ -67,7 +67,7 @@ section[id], #start { scroll-margin-top: 1.5rem; }
 }
 .hero-inner { display: grid; grid-template-columns: minmax(0, .91fr) minmax(0, 1.09fr); gap: clamp(1.6rem, 4vw, 4.1rem); align-items: center; padding-block: clamp(4rem, 8.6vw, 8rem); }
 .field { color: var(--mint); font: 600 .84rem/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.35rem; }
-h1 { font-size: clamp(2.6rem, 5.05vw, 4.67rem); line-height: 1.02; letter-spacing: -.055em; }
+h1 { font-size: clamp(2.6rem, 5.05vw, 4.5rem); line-height: 1.02; letter-spacing: -.055em; }
 :lang(ko) h1 { font-size: clamp(2.7rem, 5.1vw, 5.25rem); line-height: 1.08; letter-spacing: -.065em; }
 .hero h1 span { color: var(--mint); }
 .lead { max-width: 36rem; font-size: clamp(1rem, 1.5vw, 1.18rem); }
@@ -84,7 +84,7 @@ h1 { font-size: clamp(2.6rem, 5.05vw, 4.67rem); line-height: 1.02; letter-spacin
 
 .section { padding-block: clamp(3.75rem, 7vw, 7rem); }
 .section h2 { font-size: clamp(2.45rem, 5vw, 4.9rem); letter-spacing: -.06em; line-height: 1.06; max-width: 19ch; }
-:lang(en) :is(.hero h1, #problems h2) { letter-spacing: -.04em; }
+:lang(en) :is(h1, h2, h3, .vision-line) { letter-spacing: -.025em; }
 :lang(ko) .section h2 { font-size: clamp(2.2rem, 4.15vw, 4.35rem); line-height: 1.12; max-width: 20ch; }
 .problems-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 2.7vw, 2.5rem); margin-top: clamp(1.85rem, 3.7vw, 3.5rem); }
 .problem-card { display: flex; flex-direction: column; align-items: flex-start; }
@@ -171,7 +171,7 @@ h1 { font-size: clamp(2.6rem, 5.05vw, 4.67rem); line-height: 1.02; letter-spacin
 }
 @media (max-width: 360px) {
   .wrap { width: calc(100% - 2rem); }
-  .hero h1 { font-size: 2.53rem; }
+  .hero h1 { font-size: clamp(2.32rem, 11.25vw, 2.53rem); }
   .hero :lang(ko) h1 { font-size: 2.28rem; }
   .site-footer .brand { font-size: 1.14rem; }
   .locales { gap: .2rem; }
