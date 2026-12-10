@@ -132,6 +132,9 @@ h1 { font-size: clamp(2.6rem, 5.05vw, 4.5rem); line-height: 1.02; letter-spacing
 .site-footer { background: var(--night); color: var(--paper); border-top: 1px solid #ffffff30; }
 .footer-inner > div { display: flex; align-items: center; gap: 1.15rem; }
 .footer-inner > div a { font-size: .88rem; color: #e8dfea; text-underline-offset: .2em; line-height: 2.75rem; }
+.footer-inner .feedback-link { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .8rem; border: 1px solid #b2e8cc80;
+  border-radius: .5rem; color: var(--mint); text-decoration: none; white-space: nowrap; }
+.footer-inner .feedback-link:hover { background: #b2e8cc14; border-color: var(--mint); }
 
 .style-review { padding-block: clamp(2.4rem, 5vw, 4.6rem); }
 .style-review h1 { max-width: unset; font-size: clamp(2.5rem, 5vw, 4.6rem); }
