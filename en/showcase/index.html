@@ -15,7 +15,7 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="../../en/"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
-    <nav class="site-nav" aria-label="DH Lab"><a href="#capabilities">Features</a><a href="#example">Example</a><a href="#start">Install</a></nav>
+    <nav class="site-nav" aria-label="DH Lab"><a href="#capabilities">Features</a><a href="#example">Example</a><a href="#toolkit">Research tools</a><a href="#start">Install</a></nav>
     <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../ko/showcase/">한국어</a><a lang="en" hreflang="en" href="../../en/showcase/" aria-current="page">English</a></div>
   </div>
 </header>
@@ -31,9 +31,9 @@
           <a class="button secondary" href="#start">Install dp-kit</a>
         </div>
       </div>
-      <figure class="briefing-preview" id="briefing-preview">
-        <a class="screenshot" href="../../assets/screenshots/briefing-room.webp"><img src="../../assets/screenshots/briefing-room.webp" width="1770" height="1170" alt="In the DH Lab Briefing Room, the PM reports that a signal persisted after cleaning the antenna and asks whether to compare it with Princeton’s prediction." fetchpriority="high"></a>
-        <figcaption>Read the PM’s summary and choose the next step in the Briefing Room.</figcaption>
+      <figure class="hero-preview">
+        <a class="screenshot" href="../../assets/screenshots/team-console.webp"><img src="../../assets/screenshots/team-console.webp" width="2160" height="1200" alt="Team Console shows the instrument teammate idle, the literature teammate working, and the project manager waiting for a decision." fetchpriority="high"></a>
+        <figcaption>See what each AI is doing, then select a teammate to see its assignment and host. This preview shows the redesigned member list from the development version.</figcaption>
       </figure>
     </div>
   </section>
@@ -48,12 +48,12 @@
 <article class="feature">
   <p class="panel-name">Team Console · AISCORD</p>
   <h3>Check in on the whole team</h3>
-  <p>See who is working and who needs a reply. Divide up work and review results in a shared conversation.</p>
+  <p>See who is working and who needs a reply. Assign work and exchange results in shared conversations.</p>
 </article>
 <article class="feature">
   <p class="panel-name">Research Cards · Briefing Room</p>
   <h3>Review evidence and make the call</h3>
-  <p>Find the experiments behind a question. Read the PM’s options and the evidence for them before deciding what to do next.</p>
+  <p>Browse questions, hypotheses, experiments, and findings recorded in Git. Use your PM’s briefing to decide what to test next.</p>
 </article></div>
     </div>
   </section>
@@ -62,18 +62,63 @@
       <h2>The pigeons are gone. Why is the antenna still picking up noise?</h2>
       <p class="example-intro">At Bell Labs in the 1960s, an antenna picked up an unexpected radio signal. The researchers removed the pigeons nesting inside and cleaned the antenna. The signal stayed. Here’s what that episode from the discovery of the cosmic microwave background could look like in DH Lab.</p>
       <a class="source" href="https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background">The American Physical Society’s account</a>
-      <div class="example-steps"><article class="example-step">
+      <div class="example-steps"><article class="example-step" id="start-research">
   <div class="example-copy">
+    <p class="panel-name">Workspace</p>
     <h3>Turn an observation into a question</h3>
     <p>Could the pigeons nesting in the antenna be causing the noise? Enter the question in Workspace and pick an AI to start.</p>
   </div>
   <a class="screenshot" href="../../assets/screenshots/start-research.webp"><img src="../../assets/screenshots/start-research.webp" width="1770" height="1170" alt="A filled-in new research form asks whether pigeons are causing extra radio noise and names the research antenna-noise." loading="lazy" decoding="async"></a>
-</article><article class="example-step">
+</article>
+<article class="example-step" id="team-evidence">
   <div class="example-copy">
-    <h3>Divide the work and share the evidence</h3>
-    <p>One teammate compares the readings before and after cleaning. Another checks related predictions. Open the comparison and original paper in AISCORD.</p><a class="source" href="#briefing-preview">See the options in the briefing</a>
+    <p class="panel-name">AISCORD</p>
+    <h3>Split the investigation</h3>
+    <p>One teammate compares the readings before and after cleaning. Another checks related predictions. Open the comparison and original paper in AISCORD.</p>
   </div>
   <a class="screenshot" href="../../assets/screenshots/team-evidence.webp"><img src="../../assets/screenshots/team-evidence.webp" width="1770" height="1170" alt="In AISCORD the PM splits instrument checks and literature review. A teammate posts a before-and-after table showing the signal persists and links the original paper." loading="lazy" decoding="async"></a>
+</article>
+<article class="example-step" id="research-cards">
+  <div class="example-copy">
+    <p class="panel-name">Research Cards</p>
+    <h3>Trace the finding back to the test</h3>
+    <p>See why the team suspected the pigeons, what it compared before and after cleaning, and what the result ruled out. A fresh session can pick up from the same Git-backed question and its linked findings.</p>
+  </div>
+  <a class="screenshot" href="../../assets/screenshots/research-cards.webp"><img src="../../assets/screenshots/research-cards.webp" width="1770" height="1170" alt="Research Cards lists the question Q1, hypothesis H1, prediction P1, experiment E1, and finding F1. The open Q1 links to the finding that the signal persisted after cleaning." loading="lazy" decoding="async"></a>
+</article>
+<article class="example-step" id="briefing-room">
+  <div class="example-copy">
+    <p class="panel-name">Briefing Room</p>
+    <h3>Choose the next test</h3>
+    <p>The PM sums up what survived the cleaning test. Choose whether to compare the signal with Princeton’s prediction or recheck the receiver, and send the decision back to the team.</p>
+  </div>
+  <a class="screenshot" href="../../assets/screenshots/briefing-room.webp"><img src="../../assets/screenshots/briefing-room.webp" width="1770" height="1170" alt="The Briefing Room summarizes the persistent signal and offers to compare it with Princeton’s prediction or recheck the receiver." loading="lazy" decoding="async"></a>
+</article></div>
+    </div>
+  </section>
+  <section class="toolkit section" id="toolkit">
+    <div class="wrap">
+      <h2>Take your own research further</h2>
+      <div class="feature-grid"><article class="feature">
+  <p class="panel-name">Experiment hosts</p>
+  <h3>Run on a separate machine</h3>
+  <p>Link a project to your research and set up that project’s code and environment on an experiment server.</p>
+  <pre><code>dp project setup cache-bench</code></pre>
+  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/workspace.md#work-on-another-machine">Work on another machine</a>
+</article>
+<article class="feature">
+  <p class="panel-name">CLI · Git</p>
+  <h3>Read the research from a terminal</h3>
+  <p>See proposals and results that need a decision. Keep research records and experiment code in their own Git repositories.</p>
+  <pre><code>dp research status</code></pre>
+  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/commands.md#status">Command reference</a>
+</article>
+<article class="feature">
+  <p class="panel-name">Papers · figures · talks</p>
+  <h3>Turn evidence into a paper or talk</h3>
+  <p>Add a manuscript repository and use dedicated AI skills for writing, figures, and presentations.</p>
+  <pre><code>dp new paper my-paper --venue isca27</code></pre>
+  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/outputs.md">Guide to research outputs</a>
 </article></div>
     </div>
   </section>

@@ -15,7 +15,7 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="../../ko/"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
-    <nav class="site-nav" aria-label="DH Lab"><a href="#capabilities">주요 기능</a><a href="#example">예시 연구</a><a href="#start">설치</a></nav>
+    <nav class="site-nav" aria-label="DH Lab"><a href="#capabilities">주요 기능</a><a href="#example">예시 연구</a><a href="#toolkit">실험과 논문</a><a href="#start">설치</a></nav>
     <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../ko/showcase/" aria-current="page">한국어</a><a lang="en" hreflang="en" href="../../en/showcase/">English</a></div>
   </div>
 </header>
@@ -31,9 +31,9 @@
           <a class="button secondary" href="#start">dp-kit 설치 안내</a>
         </div>
       </div>
-      <figure class="briefing-preview" id="briefing-preview">
-        <a class="screenshot" href="../../assets/screenshots/briefing-room.webp"><img src="../../assets/screenshots/briefing-room.webp" width="1770" height="1170" alt="DH Lab Briefing Room에서 PM이 안테나 청소 뒤에도 신호가 남았다고 보고하고, 프린스턴의 예측과 대조할지 묻는다." fetchpriority="high"></a>
-        <figcaption>Briefing Room에서 PM의 요약과 다음 선택지를 봅니다.</figcaption>
+      <figure class="hero-preview">
+        <a class="screenshot" href="../../assets/screenshots/team-console.webp"><img src="../../assets/screenshots/team-console.webp" width="2160" height="1200" alt="Team Console에서 장비 담당은 비교를 마쳤고, 문헌 담당은 작업 중이며, PM은 다음 실험에 대한 결정을 기다리고 있다." fetchpriority="high"></a>
+        <figcaption>Team Console에서 여러 AI의 작업 상태를 보고, 팀원을 고르면 맡은 일과 실행 위치를 확인합니다. 새 목록 화면은 개발 버전입니다.</figcaption>
       </figure>
     </div>
   </section>
@@ -48,12 +48,12 @@
 <article class="feature">
   <p class="panel-name">Team Console · AISCORD</p>
   <h3>팀 진행 상황을 한눈에 보기</h3>
-  <p>누가 작업 중이고 누가 답을 기다리는지 보고, 대화에서 역할을 나누고 결과를 받습니다.</p>
+  <p>Team Console에서 작업 중인 세션과 답을 기다리는 세션을 봅니다. AISCORD에서 일을 나누고 자료와 결과를 주고받습니다.</p>
 </article>
 <article class="feature">
   <p class="panel-name">Research Cards · Briefing Room</p>
   <h3>근거를 보고 다음 실험 결정</h3>
-  <p>질문과 실험 기록을 함께 찾아보고, PM이 가져온 다음 선택지에 근거를 보며 답합니다.</p>
+  <p>Git에 남은 질문·가설·실험·결과를 카드로 찾아보고, PM의 브리핑에서 다음에 검증할 것을 결정합니다.</p>
 </article></div>
     </div>
   </section>
@@ -62,18 +62,63 @@
       <h2>비둘기를 내보냈는데, 왜 잡음이 그대로지?</h2>
       <p class="example-intro">1960년대 벨 연구소의 안테나에서 이상한 전파가 잡혔습니다. 연구자들은 안테나에 둥지를 튼 비둘기를 내보내고 청소했지만, 신호는 남았습니다. 우주배경복사 발견의 일화를 DH Lab 화면으로 재구성했습니다.</p>
       <a class="source" href="https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background">미국물리학회의 발견 기록</a>
-      <div class="example-steps"><article class="example-step">
+      <div class="example-steps"><article class="example-step" id="start-research">
   <div class="example-copy">
+    <p class="panel-name">Workspace</p>
     <h3>관찰을 질문으로 남깁니다</h3>
     <p>“안테나에 둥지를 튼 비둘기가 잡음의 원인일까?” Workspace에 질문을 적고 첫 AI를 고릅니다.</p>
   </div>
   <a class="screenshot" href="../../assets/screenshots/start-research.webp"><img src="../../assets/screenshots/start-research.webp" width="1770" height="1170" alt="새 연구 양식에 비둘기와 안테나 잡음에 관한 연구 질문과 antenna-noise라는 이름이 입력되어 있다." loading="lazy" decoding="async"></a>
-</article><article class="example-step">
+</article>
+<article class="example-step" id="team-evidence">
   <div class="example-copy">
-    <h3>일을 나누고 같은 근거를 봅니다</h3>
-    <p>한 팀원은 청소 전후 측정을 비교하고, 다른 팀원은 관련 예측을 조사합니다. AISCORD에서 비교표와 원논문을 확인합니다.</p><a class="source" href="#briefing-preview">브리핑에서 다음 선택지 보기</a>
+    <p class="panel-name">AISCORD</p>
+    <h3>AI 팀원에게 일을 나눠 맡깁니다</h3>
+    <p>장비 담당은 청소 전후 측정을 비교하고, 문헌 담당은 비슷한 신호를 예측한 연구를 찾습니다. AISCORD 대화에서 비교표와 원논문을 받습니다.</p>
   </div>
   <a class="screenshot" href="../../assets/screenshots/team-evidence.webp"><img src="../../assets/screenshots/team-evidence.webp" width="1770" height="1170" alt="AISCORD에서 PM이 장비 점검과 문헌 조사를 나누고, 장비 담당 팀원이 청소 전후 모두 신호가 검출됐다는 비교표와 원논문을 공유한다." loading="lazy" decoding="async"></a>
+</article>
+<article class="example-step" id="research-cards">
+  <div class="example-copy">
+    <p class="panel-name">Research Cards</p>
+    <h3>가설과 비교 실험을 찾습니다</h3>
+    <p>왜 비둘기를 의심했는지, 청소 전후에 무엇을 비교했는지 확인합니다. 며칠 뒤 다른 세션을 열어도 질문 카드에서 관련 결과를 찾아 이어갈 수 있습니다.</p>
+  </div>
+  <a class="screenshot" href="../../assets/screenshots/research-cards.webp"><img src="../../assets/screenshots/research-cards.webp" width="1770" height="1170" alt="Research Cards 목록에 질문 Q1, 가설 H1, 예측 P1, 비교 실험 E1과 결과 F1이 보이며, Q1 본문에 청소 후에도 신호가 남았다는 답과 F1 링크가 있다." loading="lazy" decoding="async"></a>
+</article>
+<article class="example-step" id="briefing-room">
+  <div class="example-copy">
+    <p class="panel-name">Briefing Room</p>
+    <h3>무엇을 더 검증할지 결정합니다</h3>
+    <p>PM은 청소 후에도 신호가 남았다고 요약합니다. 프린스턴의 예측과 대조할지, 수신기를 다시 점검할지 선택하면 답이 팀으로 전달됩니다.</p>
+  </div>
+  <a class="screenshot" href="../../assets/screenshots/briefing-room.webp"><img src="../../assets/screenshots/briefing-room.webp" width="1770" height="1170" alt="Briefing Room이 안테나 청소 후에도 남은 신호를 요약하고, 프린스턴의 예측과 대조하거나 수신기를 다시 점검하는 선택지를 제시한다." loading="lazy" decoding="async"></a>
+</article></div>
+    </div>
+  </section>
+  <section class="toolkit section" id="toolkit">
+    <div class="wrap">
+      <h2>내 연구에서는 여기까지 할 수 있습니다</h2>
+      <div class="feature-grid"><article class="feature">
+  <p class="panel-name">실험 서버</p>
+  <h3>별도 서버에서 실험 실행</h3>
+  <p>연구에 프로젝트를 연결하세요. 실험 서버에 그 프로젝트의 코드와 실행 환경을 준비할 수 있습니다.</p>
+  <pre><code>dp project setup cache-bench</code></pre>
+  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/workspace.md#work-on-another-machine">다른 머신에서 작업하기</a>
+</article>
+<article class="feature">
+  <p class="panel-name">CLI · Git</p>
+  <h3>터미널에서 연구 현황 확인</h3>
+  <p>판단을 기다리는 제안이나 결과를 터미널에서도 읽습니다. 연구 기록과 실험 코드는 각자의 Git 저장소에서 관리합니다.</p>
+  <pre><code>dp research status</code></pre>
+  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/commands.md#status">명령어 안내</a>
+</article>
+<article class="feature">
+  <p class="panel-name">논문 · 그림 · 발표</p>
+  <h3>결과를 논문과 발표로 정리</h3>
+  <p>연구에 원고 저장소를 추가하고, 전용 AI 스킬로 논문을 다듬거나 그림과 발표 자료를 만듭니다.</p>
+  <pre><code>dp new paper my-paper --venue isca27</code></pre>
+  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/outputs.md">논문·그림·발표 가이드</a>
 </article></div>
     </div>
   </section>
