@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="설치를 점검하고 로컬 사용 기록을 확인합니다.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="icon" href="../../../assets/dh-lab-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/usage.css">
+  <title>설치 상태 확인과 업데이트 · dp-kit</title>
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../../ko/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../../ko/index.html">연구팀 소개</a><a href="../../../ko/showcase/index.html">Workspace</a><a href="../../../ko/dp-kit/index.html" aria-current="location">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../../ko/dp-kit/maintenance/index.html" aria-current="page">한국어</a><a lang="en" hreflang="en" href="../../../en/dp-kit/maintenance/index.html">English</a></div>
+</div></header>
+<main class="wrap reader" id="content"><a class="back" href="../index.html#guides">전체 가이드</a>
+<article><h1>설치 상태 확인과 업데이트</h1><p>다음 명령은 어느 폴더에서 실행해도 됩니다.</p>
+<table>
+<thead>
+<tr>
+<th>확인할 것</th>
+<th>명령</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설치에 빠진 항목과 해결법</td>
+<td><code>dp self check</code></td>
+</tr>
+<tr>
+<td>현재 버전과 브랜치</td>
+<td><code>dp --version</code></td>
+</tr>
+<tr>
+<td>로그인할 때 실행되는 Workspace 서비스 상태</td>
+<td><code>dp app service status</code></td>
+</tr>
+<tr>
+<td>이 머신의 dp-kit 업데이트</td>
+<td><code>dp self update</code></td>
+</tr>
+<tr>
+<td>로컬 사용 기록 설정과 건수</td>
+<td><code>dp telemetry status</code></td>
+</tr>
+</tbody>
+</table>
+<p>연구 저장소의 규칙까지 업데이트하려면 그 안에서 <code>dp update</code>를 실행합니다. 저장소와 키트를 가져와 규칙을 동기화하고 아직 푸시하지 않은 커밋도 올립니다.</p>
+<p><a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/updates.md#the-one-command" title="GitHub · 접근 권한 필요">연구 저장소 업데이트</a> · <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/telemetry.md#what-you-choose" title="GitHub · 접근 권한 필요">사용 기록 설정</a> · <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/commands.md" title="GitHub · 접근 권한 필요">명령어 찾기</a></p></article><div class="continue"><b>이어서 보기</b><a href="../start/index.html">Workspace에서 첫 연구 시작하기</a></div></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../../ko/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../../ko/showcase/index.html">Workspace</a><a href="../../../ko/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">피드백 보내기</a></div>
+</div></footer>
+</body>
+</html>

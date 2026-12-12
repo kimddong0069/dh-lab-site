@@ -10,25 +10,23 @@
   <title>DH Lab Workspace — 연구를 관리하는 방식</title>
 </head>
 <body>
-
 <a class="skip" href="#content">본문으로 건너뛰기</a>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="../../ko/"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
-    <nav class="site-nav" aria-label="DH Lab"><a href="#capabilities">주요 기능</a><a href="#example">예시 연구</a><a href="#toolkit">실험과 논문</a><a href="#start">설치</a></nav>
-    <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../ko/showcase/" aria-current="page">한국어</a><a lang="en" hreflang="en" href="../../en/showcase/">English</a></div>
-  </div>
-</header>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../ko/index.html"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../ko/index.html">연구팀 소개</a><a href="../../ko/showcase/index.html" aria-current="location">Workspace</a><a href="../../ko/dp-kit/index.html">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../ko/showcase/index.html" aria-current="page">한국어</a><a lang="en" hreflang="en" href="../../en/showcase/index.html">English</a></div>
+</div></header>
+
 <main id="content">
   <section class="hero" id="top">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="field">Computer Architecture &amp; Systems</p>
-        <h1>DH Lab은 이렇게 연구를 관리합니다</h1>
-        <p class="lead">DH Lab Workspace는 우리 연구실에서 쓰는 연구 관리 앱입니다. AI 팀원에게 일을 맡기고, Git에 남은 실험 기록을 검토한 뒤 다음에 무엇을 검증할지 결정합니다.</p>
+        <p class="field">DH Lab Workspace</p>
+        <h1>내 연구팀은 지금 무엇을 하고 있을까?</h1>
+        <p class="lead">Workspace는 내 연구팀을 운영하는 앱입니다. Claude와 Codex에게 일을 나눠 맡기고, 두 팀원이 찾은 근거를 보고 다음 실험을 정하세요.</p>
         <div class="actions">
-          <a class="button primary" href="#example">예시 연구 보기</a>
-          <a class="button secondary" href="#start">dp-kit 설치 안내</a>
+          <a class="button primary" id="example" href="../../ko/dp-kit/tour/index.html">예시 실험으로 둘러보기</a>
+          <a class="button secondary" href="#guides">Workspace 사용 가이드</a>
         </div>
       </div>
       <figure class="hero-preview">
@@ -37,106 +35,19 @@
       </figure>
     </div>
   </section>
-  <section class="feature-overview section" id="capabilities">
-    <div class="wrap">
-      <h2>Workspace에서 하는 일</h2>
-      <div class="feature-grid"><article class="feature">
-  <p class="panel-name">Workspace</p>
-  <h3>질문 하나로 시작</h3>
-  <p>Claude, Codex, Gemini 중 이 컴퓨터에 설치된 AI를 고르세요. 팀원과 PM은 필요할 때 추가할 수 있습니다.</p>
-</article>
-<article class="feature">
-  <p class="panel-name">Team Console · AISCORD</p>
-  <h3>팀 진행 상황을 한눈에 보기</h3>
-  <p>Team Console에서 작업 중인 세션과 답을 기다리는 세션을 봅니다. AISCORD에서 일을 나누고 자료와 결과를 주고받습니다.</p>
-</article>
-<article class="feature">
-  <p class="panel-name">Research Cards · Briefing Room</p>
-  <h3>근거를 보고 다음 실험 결정</h3>
-  <p>Git에 남은 질문·가설·실험·결과를 카드로 찾아보고, PM의 브리핑에서 다음에 검증할 것을 결정합니다.</p>
-</article></div>
-    </div>
-  </section>
-  <section class="example section" id="example">
-    <div class="wrap">
-      <h2>비둘기를 내보냈는데, 왜 잡음이 그대로지?</h2>
-      <p class="example-intro">1960년대 벨 연구소의 안테나에서 이상한 전파가 잡혔습니다. 연구자들은 안테나에 둥지를 튼 비둘기를 내보내고 청소했지만, 신호는 남았습니다. 우주배경복사 발견의 일화를 DH Lab 화면으로 재구성했습니다.</p>
-      <a class="source" href="https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background">미국물리학회의 발견 기록</a>
-      <div class="example-steps"><article class="example-step" id="start-research">
-  <div class="example-copy">
-    <p class="panel-name">Workspace</p>
-    <h3>관찰을 질문으로 남깁니다</h3>
-    <p>“안테나에 둥지를 튼 비둘기가 잡음의 원인일까?” Workspace에 질문을 적고 첫 AI를 고릅니다.</p>
-  </div>
-  <a class="screenshot" href="../../assets/screenshots/start-research.webp"><img src="../../assets/screenshots/start-research.webp" width="1770" height="1170" alt="새 연구 양식에 비둘기와 안테나 잡음에 관한 연구 질문과 antenna-noise라는 이름이 입력되어 있다." loading="lazy" decoding="async"></a>
-</article>
-<article class="example-step" id="team-evidence">
-  <div class="example-copy">
-    <p class="panel-name">AISCORD</p>
-    <h3>AI 팀원에게 일을 나눠 맡깁니다</h3>
-    <p>장비 담당은 청소 전후 측정을 비교하고, 문헌 담당은 비슷한 신호를 예측한 연구를 찾습니다. AISCORD 대화에서 비교표와 원논문을 받습니다.</p>
-  </div>
-  <a class="screenshot" href="../../assets/screenshots/team-evidence.webp"><img src="../../assets/screenshots/team-evidence.webp" width="1770" height="1170" alt="AISCORD에서 PM이 장비 점검과 문헌 조사를 나누고, 장비 담당 팀원이 청소 전후 모두 신호가 검출됐다는 비교표와 원논문을 공유한다." loading="lazy" decoding="async"></a>
-</article>
-<article class="example-step" id="research-cards">
-  <div class="example-copy">
-    <p class="panel-name">Research Cards</p>
-    <h3>가설과 비교 실험을 찾습니다</h3>
-    <p>왜 비둘기를 의심했는지, 청소 전후에 무엇을 비교했는지 확인합니다. 며칠 뒤 다른 세션을 열어도 질문 카드에서 관련 결과를 찾아 이어갈 수 있습니다.</p>
-  </div>
-  <a class="screenshot" href="../../assets/screenshots/research-cards.webp"><img src="../../assets/screenshots/research-cards.webp" width="1770" height="1170" alt="Research Cards 목록에 질문 Q1, 가설 H1, 예측 P1, 비교 실험 E1과 결과 F1이 보이며, Q1 본문에 청소 후에도 신호가 남았다는 답과 F1 링크가 있다." loading="lazy" decoding="async"></a>
-</article>
-<article class="example-step" id="briefing-room">
-  <div class="example-copy">
-    <p class="panel-name">Briefing Room</p>
-    <h3>무엇을 더 검증할지 결정합니다</h3>
-    <p>PM은 청소 후에도 신호가 남았다고 요약합니다. 프린스턴의 예측과 대조할지, 수신기를 다시 점검할지 선택하면 답이 팀으로 전달됩니다.</p>
-  </div>
-  <a class="screenshot" href="../../assets/screenshots/briefing-room.webp"><img src="../../assets/screenshots/briefing-room.webp" width="1770" height="1170" alt="Briefing Room이 안테나 청소 후에도 남은 신호를 요약하고, 프린스턴의 예측과 대조하거나 수신기를 다시 점검하는 선택지를 제시한다." loading="lazy" decoding="async"></a>
-</article></div>
-    </div>
-  </section>
-  <section class="toolkit section" id="toolkit">
-    <div class="wrap">
-      <h2>실험부터 논문·발표까지</h2>
-      <p class="lead toolkit-intro">Workspace에서 보는 연구 기록은 Git에 남습니다. 같은 연구에서 dp-kit의 터미널 명령으로 실험 서버를 준비하거나 논문 작업을 시작할 수 있습니다.</p>
-      <div class="feature-grid"><article class="feature">
-  <p class="panel-name">실험 서버</p>
-  <h3>별도 서버에서 실험 실행</h3>
-  <p>연구에 프로젝트를 연결하세요. 실험 서버에 그 프로젝트의 코드와 실행 환경을 준비할 수 있습니다.</p>
-  <pre><code>dp project setup cache-bench</code></pre>
-  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/workspace.md#work-on-another-machine">다른 머신에서 작업하기</a>
-</article>
-<article class="feature">
-  <p class="panel-name">CLI · Git</p>
-  <h3>터미널에서 연구 현황 확인</h3>
-  <p>판단을 기다리는 제안이나 결과를 터미널에서도 읽습니다. 연구 기록과 실험 코드는 각자의 Git 저장소에서 관리합니다.</p>
-  <pre><code>dp research status</code></pre>
-  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/commands.md#status">명령어 안내</a>
-</article>
-<article class="feature">
-  <p class="panel-name">논문 · 그림 · 발표</p>
-  <h3>결과를 논문과 발표로 정리</h3>
-  <p>연구에 원고 저장소를 추가하고, 전용 AI 스킬로 논문을 다듬거나 그림과 발표 자료를 만듭니다.</p>
-  <pre><code>dp new paper my-paper --venue isca27</code></pre>
-  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/outputs.md">논문·그림·발표 가이드</a>
-</article></div>
-    </div>
-  </section>
-  <section class="start section" id="start">
-    <div class="wrap start-inner">
-      <h2>내 컴퓨터에서 써보기</h2>
-      <div>
-        <p>dp-kit으로 Workspace를 열고 첫 연구를 시작하세요. 설치 후 <code>dp app --demo</code>를 실행하면 Workspace의 기본 샘플 연구를 둘러볼 수 있습니다.</p>
-        <a class="button primary" href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">dp-kit 설치 안내</a>
-        <p class="install-note">macOS·Linux를 지원합니다. 설치에는 dp-kit 저장소 접근 권한이 필요합니다.</p>
-      </div>
+  <section class="section workspace-guides" id="guides">
+    <div class="wrap" id="capabilities">
+      <h2>Workspace 사용 가이드</h2>
+      <section class="task-group"><h3>처음 팀을 열 때</h3><ul><li><a href="../../ko/dp-kit/start/index.html"><strong>Workspace에서 첫 연구 시작하기</strong><span>질문을 적고 첫 AI가 보이는 대시보드를 엽니다.</span></a></li><li><a href="../../ko/dp-kit/join/index.html"><strong>기존 연구팀에 참여하기</strong><span>일회용 코드로 이 컴퓨터에서 팀 연구를 엽니다.</span></a></li></ul></section><section class="task-group"><h3>팀이 일하고 있을 때</h3><ul><li><a href="../../ko/dp-kit/team/index.html"><strong>팀원에게 일 맡기기</strong><span>다른 AI를 팀원으로 추가하고, 결과를 올린 팀원에게 질문합니다.</span></a></li><li><a href="../../ko/dp-kit/evidence/index.html"><strong>결론을 뒷받침하는 실험 찾기</strong><span>결과가 어느 예측과 실험에서 나왔는지 확인합니다.</span></a></li><li><a href="../../ko/dp-kit/briefing/index.html"><strong>브리핑을 읽고 다음 실험 고르기</strong><span>PM이 제시한 선택지를 검토하고 결정을 보냅니다.</span></a></li></ul></section>
     </div>
   </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-inner"><a class="brand" href="../../ko/"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a><div><a href="../../ko/">DH Lab 소개</a><a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a></div></div>
-</footer>
 
+
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../ko/index.html"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../ko/showcase/index.html">Workspace</a><a href="../../ko/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">피드백 보내기</a></div>
+</div></footer>
 </body>
 </html>

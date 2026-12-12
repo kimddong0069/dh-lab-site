@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="dp-kit에는 연구 질문과 근거를 Git에 남기는 규칙, AI 팀원에게 건네는 연구 스킬, 팀을 띄우는 dp 명령이 담겨 있습니다. 먼저 쓰던 AI 하나로 시작하고, 필요할 때 Claude와 Codex를 같은 팀에 넣으세요.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="icon" href="../../assets/dh-lab-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/usage.css">
+  <title>dp-kit · 사용 가이드</title>
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../ko/index.html"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../ko/index.html">연구팀 소개</a><a href="../../ko/showcase/index.html">Workspace</a><a href="../../ko/dp-kit/index.html" aria-current="location">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../ko/dp-kit/index.html" aria-current="page">한국어</a><a lang="en" hreflang="en" href="../../en/dp-kit/index.html">English</a></div>
+</div></header>
+<main id="content"><section class="hero"><div class="wrap hero-inner">
+<div class="hero-copy"><p class="field">dp-kit</p><h1>내 연구팀을 꾸리는<br><span>규칙과 도구</span></h1><p class="lead">dp-kit에는 연구 질문과 근거를 Git에 남기는 규칙, AI 팀원에게 건네는 연구 스킬, 팀을 띄우는 dp 명령이 담겨 있습니다. 먼저 쓰던 AI 하나로 시작하고, 필요할 때 Claude와 Codex를 같은 팀에 넣으세요.</p>
+<div class="actions"><a class="button primary" href="start/index.html">첫 연구 시작하기</a>
+<a class="button secondary" href="#install">dp-kit 설치</a></div></div>
+<figure class="hero-art"><img src="../../assets/illustrations/record.webp" width="1200" height="800"
+fetchpriority="high" alt="질문과 실험 설정, 결과를 한 연구 기록에 연결한 그림."></figure></div></section>
+<section id="guides" class="wrap section catalog"><h2>사용 가이드</h2><section class="category"><h3>연구팀 꾸리기</h3><ul><li><a href="start/index.html"><strong>Workspace에서 첫 연구 시작하기</strong>
+<span>질문을 적고 첫 AI가 보이는 대시보드를 엽니다.</span></a></li><li><a href="join/index.html"><strong>기존 연구팀에 참여하기</strong>
+<span>일회용 코드로 이 컴퓨터에서 팀 연구를 엽니다.</span></a></li><li><a href="team/index.html"><strong>팀원에게 일 맡기기</strong>
+<span>다른 AI를 팀원으로 추가하고, 결과를 올린 팀원에게 질문합니다.</span></a></li></ul></section><section class="category"><h3>실험과 결과 검토하기</h3><ul><li><a href="experiments/index.html"><strong>실험할 프로젝트 준비하기</strong>
+<span>연구에 프로젝트를 연결하고 실험 머신에 코드를 준비합니다.</span></a></li><li><a href="evidence/index.html"><strong>결론을 뒷받침하는 실험 찾기</strong>
+<span>결과가 어느 예측과 실험에서 나왔는지 확인합니다.</span></a></li><li><a href="briefing/index.html"><strong>브리핑을 읽고 다음 실험 고르기</strong>
+<span>PM이 제시한 선택지를 검토하고 결정을 보냅니다.</span></a></li><li><a href="outputs/index.html"><strong>결과로 논문·그림·발표 만들기</strong>
+<span>검증한 결과를 원고, 그림, 슬라이드에 담습니다.</span></a></li></ul></section><section class="category"><h3>터미널에서 작업하기</h3><ul><li><a href="terminal/index.html"><strong>터미널에서 연구 현황 보기</strong>
+<span>최근 결과와 작업 중인 팀원, 연결한 저장소를 확인합니다.</span></a></li><li><a href="maintenance/index.html"><strong>설치 상태 확인과 업데이트</strong>
+<span>설치를 점검하고 로컬 사용 기록을 확인합니다.</span></a></li></ul></section></section>
+<section id="toolkit" class="capabilities section"><div class="wrap"><h2>실험부터 논문·발표까지</h2>
+<div class="kit-tools"><article><h3>별도 서버에서 실험 실행</h3><p>연구에 프로젝트를 연결하세요. 실험 서버에 그 프로젝트의 코드와 실행 환경을 준비할 수 있습니다.</p>
+<pre><code>dp project setup cache-bench</code></pre>
+<a href="experiments/index.html">다른 머신에서 작업하기</a></article><article><h3>터미널에서 연구 현황 확인</h3><p>판단을 기다리는 제안이나 결과를 터미널에서도 읽습니다. 연구 기록과 실험 코드는 각자의 Git 저장소에서 관리합니다.</p>
+<pre><code>dp research status</code></pre>
+<a href="terminal/index.html">명령어 안내</a></article><article><h3>결과를 논문과 발표로 정리</h3><p>연구에 원고 저장소를 추가하고, 전용 AI 스킬로 논문을 다듬거나 그림과 발표 자료를 만듭니다.</p>
+<pre><code>dp new paper my-paper --venue isca27</code></pre>
+<a href="outputs/index.html">논문·그림·발표 가이드</a></article></div></div></section>
+<section id="install" class="vision section install"><div class="wrap install-grid">
+<div><h2>dp-kit 설치</h2><p>macOS 또는 Linux, Git 2.27 이상, Bash 3.2 이상, Python 3, 비공개 dp-kit 저장소에 대한 SSH 접근 권한이 필요합니다. 설치 중 Workspace를 선택한 뒤 새 터미널을 여세요.</p>
+<pre><code>git clone --sparse --branch stable git@github.com:kimddong0069/dp-kit.git ~/dp-kit
+~/dp-kit/install.sh</code></pre><a href="start/index.html">첫 연구 시작하기</a></div>
+<div><h3>샘플 팀 열기</h3><p>설치를 마치면 아래 명령으로 앱의 샘플 팀을 여세요. 이 팀은 CPU가 어디에 시간을 쓰는지 조사합니다. 팀원의 상태와 연구 카드, 브리핑을 직접 열어볼 수 있습니다.</p><pre><code>dp app --demo</code></pre></div>
+</div></section></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../ko/index.html"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../ko/showcase/index.html">Workspace</a><a href="../../ko/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">피드백 보내기</a></div>
+</div></footer>
+</body>
+</html>

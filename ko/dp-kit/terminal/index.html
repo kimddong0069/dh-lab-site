@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="최근 결과와 작업 중인 팀원, 연결한 저장소를 확인합니다.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="icon" href="../../../assets/dh-lab-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/usage.css">
+  <title>터미널에서 연구 현황 보기 · dp-kit</title>
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../../ko/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../../ko/index.html">연구팀 소개</a><a href="../../../ko/showcase/index.html">Workspace</a><a href="../../../ko/dp-kit/index.html" aria-current="location">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../../ko/dp-kit/terminal/index.html" aria-current="page">한국어</a><a lang="en" hreflang="en" href="../../../en/dp-kit/terminal/index.html">English</a></div>
+</div></header>
+<main class="wrap reader" id="content"><a class="back" href="../index.html#guides">전체 가이드</a>
+<article><h1>터미널에서 연구 현황 보기</h1><p>연구 저장소에서 터미널을 여세요. 팀이 어디까지 왔는지 확인하는 데에는 다음 세 명령이면 됩니다.</p>
+<table>
+<thead>
+<tr>
+<th>궁금한 것</th>
+<th>명령</th>
+<th>확인할 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>최근에 무엇이 바뀌었나?</td>
+<td><code>dp research status --since "3 days ago"</code></td>
+<td>새 결과와 제안, 결정</td>
+</tr>
+<tr>
+<td>누가 무엇을 하고 있나?</td>
+<td><code>dp session list</code></td>
+<td>팀원 이름과 상태, 맡은 일</td>
+</tr>
+<tr>
+<td>이 머신에 무엇이 있나?</td>
+<td><code>dp status</code></td>
+<td>연구 체크아웃과 연결된 프로젝트·논문</td>
+</tr>
+</tbody>
+</table>
+<p>한 사람의 작업은 <code>dp session show lit</code>로 확인합니다. <code>lit</code> 대신 목록에서 본 이름을 넣으세요. 앱으로 이어서 보려면 같은 폴더에서 <code>dp app</code>을 실행합니다.</p>
+<p>추가 스킬을 찾으려면 <code>dp skills list --optional</code>을 실행하고 원하는 항목을 <code>dp skills install &lt;name&gt;</code>으로 설치하세요. 설치 위치는 <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/skills/README.md#install-and-update" title="GitHub · 접근 권한 필요">스킬 목록</a>에서 확인할 수 있습니다.</p>
+<p><a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/commands.md" title="GitHub · 접근 권한 필요">전체 명령어 레퍼런스</a></p></article><div class="continue"><b>이어서 보기</b><a href="../maintenance/index.html">설치 상태 확인과 업데이트</a></div></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../../ko/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../../ko/showcase/index.html">Workspace</a><a href="../../../ko/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">피드백 보내기</a></div>
+</div></footer>
+</body>
+</html>

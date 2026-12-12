@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Link a project and prepare its code on an experiment machine.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="icon" href="../../../assets/dh-lab-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/usage.css">
+  <title>Prepare an experiment · dp-kit</title>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../../en/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../../en/index.html">The lab</a><a href="../../../en/showcase/index.html">Workspace</a><a href="../../../en/dp-kit/index.html" aria-current="location">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../../ko/dp-kit/experiments/index.html">한국어</a><a lang="en" hreflang="en" href="../../../en/dp-kit/experiments/index.html" aria-current="page">English</a></div>
+</div></header>
+<main class="wrap reader" id="content"><a class="back" href="../index.html#guides">All guides</a>
+<article><h1>Prepare a project for experiments</h1><p>Keep the question and findings in the research repository. Put the code, experiment recipe, and run outputs in a linked project.</p>
+<ol>
+<li>From inside the research, run <code>dp new project cache-bench</code>. Replace <code>cache-bench</code> with your project name. Run <code>dp status</code> to see the project in the research.</li>
+<li>To work on another machine, give the project a Git remote and push it. Run <code>dp update</code> in the research to record the remote and share the updated project list. This also pushes any pending research commits.</li>
+<li>On the experiment machine, open a checkout of the research and run <code>dp project setup cache-bench</code>. This prepares the project's code repositories and environment on that machine.</li>
+</ol>
+<p>When the run is ready, ask the teammate to link its result to the prediction it tested.</p>
+<p><a href="../evidence/index.html">Read the resulting finding</a> · <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/workspace.md#add-a-project-or-a-paper" title="GitHub · members">Projects and remotes</a> · <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/team.md#3-a-place-to-run-experiments" title="GitHub · members">Choose an experiment host</a></p></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../../en/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../../en/showcase/index.html">Workspace</a><a href="../../../en/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">Feedback</a></div>
+</div></footer>
+</body>
+</html>

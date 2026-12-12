@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See recent findings, sessions, and checkouts from the terminal.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="icon" href="../../../assets/dh-lab-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/usage.css">
+  <title>Check research status · dp-kit</title>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../../en/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../../en/index.html">The lab</a><a href="../../../en/showcase/index.html">Workspace</a><a href="../../../en/dp-kit/index.html" aria-current="location">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../../ko/dp-kit/terminal/index.html">한국어</a><a lang="en" hreflang="en" href="../../../en/dp-kit/terminal/index.html" aria-current="page">English</a></div>
+</div></header>
+<main class="wrap reader" id="content"><a class="back" href="../index.html#guides">All guides</a>
+<article><h1>Check your research from the terminal</h1><p>Open a terminal in the research repository. You can pick up where the team left off with three questions.</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Command</th>
+<th>Look for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What changed?</td>
+<td><code>dp research status --since "3 days ago"</code></td>
+<td>New findings, proposals, and decisions.</td>
+</tr>
+<tr>
+<td>Who is working on it?</td>
+<td><code>dp session list</code></td>
+<td>The teammate's name, state, and assignment.</td>
+</tr>
+<tr>
+<td>What is available on this machine?</td>
+<td><code>dp status</code></td>
+<td>The research checkout and its linked projects and papers.</td>
+</tr>
+</tbody>
+</table>
+<p>To inspect one member, run <code>dp session show lit</code>, replacing <code>lit</code> with a name from the list. To see its work in Workspace, run <code>dp app</code> from the research directory.</p>
+<p>For an optional skill, run <code>dp skills list --optional</code> to see the choices and <code>dp skills install &lt;name&gt;</code> to install one. See the <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/skills/README.md#install-and-update" title="GitHub · members">skill catalog</a> for where it goes.</p>
+<p><a href="../evidence/index.html">Review the evidence</a> · <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/commands.md" title="GitHub · members">Find another command</a> · <a href="../maintenance/index.html">Check the installation</a></p></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../../en/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../../en/showcase/index.html">Workspace</a><a href="../../../en/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">Feedback</a></div>
+</div></footer>
+</body>
+</html>

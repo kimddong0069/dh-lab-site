@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="dp-kit gives your lab a protocol for recording questions and evidence in Git, research skills for AI teammates, and the dp command to set up the team. Start with one AI you use, then put Claude and Codex on the same team when you need both.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="icon" href="../../assets/dh-lab-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/usage.css">
+  <title>dp-kit · Usage guides</title>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../en/index.html"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../en/index.html">The lab</a><a href="../../en/showcase/index.html">Workspace</a><a href="../../en/dp-kit/index.html" aria-current="location">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../ko/dp-kit/index.html">한국어</a><a lang="en" hreflang="en" href="../../en/dp-kit/index.html" aria-current="page">English</a></div>
+</div></header>
+<main id="content"><section class="hero"><div class="wrap hero-inner">
+<div class="hero-copy"><p class="field">dp-kit</p><h1>The rules and tools<br><span>behind your lab.</span></h1><p class="lead">dp-kit gives your lab a protocol for recording questions and evidence in Git, research skills for AI teammates, and the dp command to set up the team. Start with one AI you use, then put Claude and Codex on the same team when you need both.</p>
+<div class="actions"><a class="button primary" href="start/index.html">Start your research</a>
+<a class="button secondary" href="#install">Install dp-kit</a></div></div>
+<figure class="hero-art"><img src="../../assets/illustrations/record.webp" width="1200" height="800"
+fetchpriority="high" alt="An illustrated research record links a question, experimental settings, and the resulting plot."></figure></div></section>
+<section id="guides" class="wrap section catalog"><h2>Usage guides</h2><section class="category"><h3>Start a research team</h3><ul><li><a href="start/index.html"><strong>Start in Workspace</strong>
+<span>Go from a question to a Dashboard with your first AI.</span></a></li><li><a href="join/index.html"><strong>Join an existing team</strong>
+<span>Open a team’s research on this computer with a one-time code.</span></a></li><li><a href="team/index.html"><strong>Give a teammate a problem</strong>
+<span>Add another AI, give it a job, and follow up on its findings.</span></a></li></ul></section><section class="category"><h3>Work with evidence</h3><ul><li><a href="experiments/index.html"><strong>Prepare an experiment</strong>
+<span>Link a project and prepare its code on an experiment machine.</span></a></li><li><a href="evidence/index.html"><strong>Trace a finding</strong>
+<span>Follow a conclusion back to the prediction and experiment.</span></a></li><li><a href="briefing/index.html"><strong>Respond to a briefing</strong>
+<span>Read the PM's alternatives and send your decision.</span></a></li><li><a href="outputs/index.html"><strong>Write and present results</strong>
+<span>Use a finding in a manuscript, figure, or talk.</span></a></li></ul></section><section class="category"><h3>Use the terminal</h3><ul><li><a href="terminal/index.html"><strong>Check research status</strong>
+<span>See recent findings, sessions, and checkouts from the terminal.</span></a></li><li><a href="maintenance/index.html"><strong>Check or update dp-kit</strong>
+<span>Check the installation, update a machine, and inspect local records.</span></a></li></ul></section></section>
+<section id="toolkit" class="capabilities section"><div class="wrap"><h2>From experiments to papers and talks</h2>
+<div class="kit-tools"><article><h3>Run on a separate machine</h3><p>Link a project to your research and set up that project’s code and environment on an experiment server.</p>
+<pre><code>dp project setup cache-bench</code></pre>
+<a href="experiments/index.html">Work on another machine</a></article><article><h3>Read the research from a terminal</h3><p>See proposals and results that need a decision. Keep research records and experiment code in their own Git repositories.</p>
+<pre><code>dp research status</code></pre>
+<a href="terminal/index.html">Command reference</a></article><article><h3>Turn evidence into a paper or talk</h3><p>Add a manuscript repository and use dedicated AI skills for writing, figures, and presentations.</p>
+<pre><code>dp new paper my-paper --venue isca27</code></pre>
+<a href="outputs/index.html">Guide to research outputs</a></article></div></div></section>
+<section id="install" class="vision section install"><div class="wrap install-grid">
+<div><h2>Install dp-kit</h2><p>You'll need macOS or Linux, Git 2.27+, Bash 3.2+, Python 3, and SSH access to the private dp-kit repository. Choose Workspace when the installer offers it, then open a new terminal.</p>
+<pre><code>git clone --sparse --branch stable git@github.com:kimddong0069/dp-kit.git ~/dp-kit
+~/dp-kit/install.sh</code></pre><a href="start/index.html">Start your research</a></div>
+<div><h3>Try the sample team</h3><p>After installation, open the built-in sample team with this command. Its research asks where the CPU spends its time. Explore the team list, research cards, and briefings in the app.</p><pre><code>dp app --demo</code></pre></div>
+</div></section></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../en/index.html"><img class="brand-mark" src="../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../en/showcase/index.html">Workspace</a><a href="../../en/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">Feedback</a></div>
+</div></footer>
+</body>
+</html>

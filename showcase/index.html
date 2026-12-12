@@ -10,25 +10,23 @@
   <title>DH Lab Workspace — How we manage research</title>
 </head>
 <body>
-
 <a class="skip" href="#content">Skip to content</a>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="../en/"><img class="brand-mark" src="../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
-    <nav class="site-nav" aria-label="DH Lab"><a href="#capabilities">Features</a><a href="#example">Example</a><a href="#toolkit">Research tools</a><a href="#start">Install</a></nav>
-    <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../ko/showcase/">한국어</a><a lang="en" hreflang="en" href="../en/showcase/" aria-current="page">English</a></div>
-  </div>
-</header>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../en/index.html"><img class="brand-mark" src="../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../en/index.html">The lab</a><a href="../en/showcase/index.html" aria-current="location">Workspace</a><a href="../en/dp-kit/index.html">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../ko/showcase/index.html">한국어</a><a lang="en" hreflang="en" href="../en/showcase/index.html" aria-current="page">English</a></div>
+</div></header>
+
 <main id="content">
   <section class="hero" id="top">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="field">Computer Architecture &amp; Systems</p>
-        <h1>How DH Lab manages research</h1>
-        <p class="lead">DH Lab Workspace is the app we built to manage research in our lab. We assign work to AI teammates, review experiment records in Git, and decide what to test next.</p>
+        <p class="field">DH Lab Workspace</p>
+        <h1>What is my research team working on?</h1>
+        <p class="lead">Workspace is where you run your research team. Give Claude and Codex different jobs, review the evidence they bring back, and choose your next experiment.</p>
         <div class="actions">
-          <a class="button primary" href="#example">See an example</a>
-          <a class="button secondary" href="#start">Install dp-kit</a>
+          <a class="button primary" id="example" href="../en/dp-kit/tour/index.html">Explore a sample experiment</a>
+          <a class="button secondary" href="#guides">Workspace guides</a>
         </div>
       </div>
       <figure class="hero-preview">
@@ -37,106 +35,19 @@
       </figure>
     </div>
   </section>
-  <section class="feature-overview section" id="capabilities">
-    <div class="wrap">
-      <h2>What you can do in Workspace</h2>
-      <div class="feature-grid"><article class="feature">
-  <p class="panel-name">Workspace</p>
-  <h3>Start with one question</h3>
-  <p>Pick Claude, Codex, or Gemini from the AIs installed on your computer. Add teammates or a project manager as the work grows.</p>
-</article>
-<article class="feature">
-  <p class="panel-name">Team Console · AISCORD</p>
-  <h3>Check in on the whole team</h3>
-  <p>See who is working and who needs a reply. Assign work and exchange results in shared conversations.</p>
-</article>
-<article class="feature">
-  <p class="panel-name">Research Cards · Briefing Room</p>
-  <h3>Review evidence and make the call</h3>
-  <p>Browse questions, hypotheses, experiments, and findings recorded in Git. Use your PM’s briefing to decide what to test next.</p>
-</article></div>
-    </div>
-  </section>
-  <section class="example section" id="example">
-    <div class="wrap">
-      <h2>The pigeons are gone. Why is the antenna still picking up noise?</h2>
-      <p class="example-intro">At Bell Labs in the 1960s, an antenna picked up an unexpected radio signal. The researchers removed the pigeons nesting inside and cleaned the antenna. The signal stayed. Here’s what that episode from the discovery of the cosmic microwave background could look like in DH Lab.</p>
-      <a class="source" href="https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background">The American Physical Society’s account</a>
-      <div class="example-steps"><article class="example-step" id="start-research">
-  <div class="example-copy">
-    <p class="panel-name">Workspace</p>
-    <h3>Turn an observation into a question</h3>
-    <p>Could the pigeons nesting in the antenna be causing the noise? Enter the question in Workspace and pick an AI to start.</p>
-  </div>
-  <a class="screenshot" href="../assets/screenshots/start-research.webp"><img src="../assets/screenshots/start-research.webp" width="1770" height="1170" alt="A filled-in new research form asks whether pigeons are causing extra radio noise and names the research antenna-noise." loading="lazy" decoding="async"></a>
-</article>
-<article class="example-step" id="team-evidence">
-  <div class="example-copy">
-    <p class="panel-name">AISCORD</p>
-    <h3>Split the investigation</h3>
-    <p>One teammate compares the readings before and after cleaning. Another checks related predictions. Open the comparison and original paper in AISCORD.</p>
-  </div>
-  <a class="screenshot" href="../assets/screenshots/team-evidence.webp"><img src="../assets/screenshots/team-evidence.webp" width="1770" height="1170" alt="In AISCORD the PM splits instrument checks and literature review. A teammate posts a before-and-after table showing the signal persists and links the original paper." loading="lazy" decoding="async"></a>
-</article>
-<article class="example-step" id="research-cards">
-  <div class="example-copy">
-    <p class="panel-name">Research Cards</p>
-    <h3>Trace the finding back to the test</h3>
-    <p>See why the team suspected the pigeons, what it compared before and after cleaning, and what the result ruled out. A fresh session can pick up from the same Git-backed question and its linked findings.</p>
-  </div>
-  <a class="screenshot" href="../assets/screenshots/research-cards.webp"><img src="../assets/screenshots/research-cards.webp" width="1770" height="1170" alt="Research Cards lists the question Q1, hypothesis H1, prediction P1, experiment E1, and finding F1. The open Q1 links to the finding that the signal persisted after cleaning." loading="lazy" decoding="async"></a>
-</article>
-<article class="example-step" id="briefing-room">
-  <div class="example-copy">
-    <p class="panel-name">Briefing Room</p>
-    <h3>Choose the next test</h3>
-    <p>The PM sums up what survived the cleaning test. Choose whether to compare the signal with Princeton’s prediction or recheck the receiver, and send the decision back to the team.</p>
-  </div>
-  <a class="screenshot" href="../assets/screenshots/briefing-room.webp"><img src="../assets/screenshots/briefing-room.webp" width="1770" height="1170" alt="The Briefing Room summarizes the persistent signal and offers to compare it with Princeton’s prediction or recheck the receiver." loading="lazy" decoding="async"></a>
-</article></div>
-    </div>
-  </section>
-  <section class="toolkit section" id="toolkit">
-    <div class="wrap">
-      <h2>From experiments to papers and talks</h2>
-      <p class="lead toolkit-intro">Workspace reads the research records kept in Git. Use the dp-kit CLI in the same research workspace to set up an experiment server or start a manuscript.</p>
-      <div class="feature-grid"><article class="feature">
-  <p class="panel-name">Experiment hosts</p>
-  <h3>Run on a separate machine</h3>
-  <p>Link a project to your research and set up that project’s code and environment on an experiment server.</p>
-  <pre><code>dp project setup cache-bench</code></pre>
-  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/workspace.md#work-on-another-machine">Work on another machine</a>
-</article>
-<article class="feature">
-  <p class="panel-name">CLI · Git</p>
-  <h3>Read the research from a terminal</h3>
-  <p>See proposals and results that need a decision. Keep research records and experiment code in their own Git repositories.</p>
-  <pre><code>dp research status</code></pre>
-  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/commands.md#status">Command reference</a>
-</article>
-<article class="feature">
-  <p class="panel-name">Papers · figures · talks</p>
-  <h3>Turn evidence into a paper or talk</h3>
-  <p>Add a manuscript repository and use dedicated AI skills for writing, figures, and presentations.</p>
-  <pre><code>dp new paper my-paper --venue isca27</code></pre>
-  <a class="source" href="https://github.com/kimddong0069/dp-kit/blob/stable/docs/outputs.md">Guide to research outputs</a>
-</article></div>
-    </div>
-  </section>
-  <section class="start section" id="start">
-    <div class="wrap start-inner">
-      <h2>Try it on your computer</h2>
-      <div>
-        <p>Install dp-kit to open Workspace and start your own research. Run <code>dp app --demo</code> after installation to explore the built-in sample research.</p>
-        <a class="button primary" href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">Install dp-kit</a>
-        <p class="install-note">Available on macOS and Linux. Installation requires access to the dp-kit repository.</p>
-      </div>
+  <section class="section workspace-guides" id="guides">
+    <div class="wrap" id="capabilities">
+      <h2>Workspace guides</h2>
+      <section class="task-group"><h3>Open your first team</h3><ul><li><a href="../en/dp-kit/start/index.html"><strong>Start in Workspace</strong><span>Go from a question to a Dashboard with your first AI.</span></a></li><li><a href="../en/dp-kit/join/index.html"><strong>Join an existing team</strong><span>Open a team’s research on this computer with a one-time code.</span></a></li></ul></section><section class="task-group"><h3>Work with your team</h3><ul><li><a href="../en/dp-kit/team/index.html"><strong>Give a teammate a problem</strong><span>Add another AI, give it a job, and follow up on its findings.</span></a></li><li><a href="../en/dp-kit/evidence/index.html"><strong>Trace a finding</strong><span>Follow a conclusion back to the prediction and experiment.</span></a></li><li><a href="../en/dp-kit/briefing/index.html"><strong>Respond to a briefing</strong><span>Read the PM&#x27;s alternatives and send your decision.</span></a></li></ul></section>
     </div>
   </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-inner"><a class="brand" href="../en/"><img class="brand-mark" src="../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a><div><a href="../en/">DH Lab home</a><a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a></div></div>
-</footer>
 
+
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../en/index.html"><img class="brand-mark" src="../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../en/showcase/index.html">Workspace</a><a href="../en/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">Feedback</a></div>
+</div></footer>
 </body>
 </html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check the installation, update a machine, and inspect local records.">
+  <meta name="theme-color" content="#211a2b">
+  <link rel="icon" href="../../../assets/dh-lab-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/usage.css">
+  <title>Check or update dp-kit · dp-kit</title>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="../../../en/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <nav class="site-nav" aria-label="DH Lab"><a href="../../../en/index.html">The lab</a><a href="../../../en/showcase/index.html">Workspace</a><a href="../../../en/dp-kit/index.html" aria-current="location">dp-kit</a></nav>
+  <div class="locales" aria-label="Language"><a lang="ko" hreflang="ko" href="../../../ko/dp-kit/maintenance/index.html">한국어</a><a lang="en" hreflang="en" href="../../../en/dp-kit/maintenance/index.html" aria-current="page">English</a></div>
+</div></header>
+<main class="wrap reader" id="content"><a class="back" href="../index.html#guides">All guides</a>
+<article><h1>Check or update this machine</h1><p>Start with the question you need to answer. These commands work from any directory.</p>
+<table>
+<thead>
+<tr>
+<th>What you want to know</th>
+<th>What to run</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Is the installation ready?</td>
+<td><code>dp self check</code> lists missing requirements and suggested fixes.</td>
+</tr>
+<tr>
+<td>Which version am I running?</td>
+<td><code>dp --version</code> shows the version and branch.</td>
+</tr>
+<tr>
+<td>Is Workspace running at login?</td>
+<td><code>dp app service status</code> reports the local service state.</td>
+</tr>
+<tr>
+<td>Can I update just dp-kit?</td>
+<td><code>dp self update</code> updates the kit on this machine.</td>
+</tr>
+<tr>
+<td>Is local usage recording on?</td>
+<td><code>dp telemetry status</code> shows your setting and record count.</td>
+</tr>
+</tbody>
+</table>
+<p>To bring repository rules up to date as well, run <code>dp update</code> inside the research. It pulls the repository and kit, syncs the rules, and pushes pending commits. Read the update guide before using it in a shared checkout.</p>
+<p><a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/updates.md#the-one-command" title="GitHub · members">Update a research</a> · <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/telemetry.md#what-you-choose" title="GitHub · members">Manage usage records</a> · <a class="member-link" href="https://github.com/kimddong0069/dp-kit/blob/main/docs/commands.md" title="GitHub · members">Find a command</a></p></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="../../../en/index.html"><img class="brand-mark" src="../../../assets/dh-lab-mark.svg" width="32" height="32" alt=""><span>DH Lab</span></a>
+  <div><a href="../../../en/showcase/index.html">Workspace</a><a href="../../../en/dp-kit/index.html">dp-kit</a>
+  <a href="https://github.com/kimddong0069/dp-kit/tree/stable#-install">GitHub</a><a class="feedback-link" href="https://dh-lab-feedback.dh-lab-research.workers.dev/">Feedback</a></div>
+</div></footer>
+</body>
+</html>
